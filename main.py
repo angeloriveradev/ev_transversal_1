@@ -38,7 +38,6 @@ while True:
     elif opcion == 4:
         print("\nPrograma finalizado.\n")
         break
-    elif opcion == 5:
-        imprimir_lista()
+
     else:
         print("\nIngrese una opcion dentro del menú.")

@@ -61,9 +61,3 @@ def eliminar_producto(modelo):
             break
     if not encontrado:
         print("No se existe stock de esa marca.")
-
-def imprimir_lista():
-    for i in productos:
-        modelo = productos[i]
-        cantidad = stock[i]
-        print(f"Modelo: {modelo} - Stock: {cantidad}")
